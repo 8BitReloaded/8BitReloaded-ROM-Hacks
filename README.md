@@ -59,8 +59,9 @@ An expanded 13-scene beat 'em up campaign with revised encounters, boss dialogue
 | Edition | Required base CRC32 | Download |
 | --- | --- | --- |
 | Heist in Time — Standard | 5940BD99 (headerless US Turtles in Time) | [BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/tmnt/heist-in-time/Heist-PC-Gauntlet-Standard.bps) |
+| Heist in Time — Enhanced PC (MSU-1, standard lives) | 5940BD99 (same base) | [ZIP — patch + music (129 MiB)](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/heist-in-time-beta1-pc/Heist-in-Time-PC-Standard-Patch-and-Music.zip) |
 
-[Installation and checksum guide](tmnt/heist-in-time/README.md)
+[Installation and checksum guide](tmnt/heist-in-time/README.md) · [Enhanced PC release notes](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc)
 
 ## How to apply a patch
 
@@ -81,6 +82,6 @@ Report bugs in the repository's [Issues](https://github.com/8BitReloaded/8BitRel
 
 This is an unofficial, non-commercial fan-project collection, not affiliated with the companies that own the original games. Their respective owners retain all rights to the original games and trademarks.
 
-This repository distributes patch files, documentation, fan cover artwork and preview screenshots only. No complete game ROMs, save files or commercial audio tracks are distributed.
+This repository distributes patch files, documentation, fan cover artwork and preview screenshots, plus the optional enhanced PC music package as a release asset. No complete game ROMs or save files are distributed.
 
 Thank you for playing — **8BitReloaded**.
