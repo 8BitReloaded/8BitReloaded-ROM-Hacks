@@ -6,7 +6,7 @@ The 8BitReloaded expanded SNES campaign features 13 scenes, updated boss encount
 
 ## Download
 
-[Heist in Time Standard BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/tmnt/heist-in-time/Heist-PC-Gauntlet-Standard.bps)
+[Heist in Time Standard BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/heist-in-time-beta1-pc/Heist-PC-Gauntlet-Standard.bps)
 
 Apply to your own clean, headerless US Teenage Mutant Ninja Turtles IV: Turtles in Time ROM. Verify before patching:
 
@@ -19,7 +19,7 @@ Use a BPS-compatible patcher, leave checksum validation enabled, and save the ou
 
 ## Enhanced PC Edition (MSU-1)
 
-[Download the complete patch + music ZIP (129 MiB)](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/heist-in-time-beta1-pc/Heist-in-Time-PC-Standard-Patch-and-Music.zip) · [Release notes](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc)
+[Download the complete patch + music ZIP (129 MiB)](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/heist-in-time-beta1-pc/Heist-in-Time-PC-Standard-Patch-and-Music.zip) · [Release page and notes](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc)
 
 Extract the entire archive, then follow `START HERE.txt`. Apply the included BPS to the same clean base shown above, save as `Heist-PC-Gauntlet-Standard.sfc` in the included `Play` folder, and launch with an MSU-1-capable SNES emulator. Keep all nine PCM files and the MSU file beside the patched ROM. No ROM or emulator is included. The supplied ZIP is unchanged; its legacy private-review note is superseded by the public release.
 
