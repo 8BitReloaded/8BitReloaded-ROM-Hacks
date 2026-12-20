@@ -6,6 +6,8 @@ Welcome to the official 8BitReloaded patch download hub. We make free fan-made r
 
 ### Pokémon — Gen 1 Redux (GB/GBC)
 
+<img src="pokemon/gen-1/cover.webp" width="450" alt="Pokémon Redux fan cover — Same roots. A brighter journey.">
+
 The original Red and Blue engine, with Game Boy Color enhancements. Final clean-inventory release, October 12, 2026.
 
 | Edition | Required base | Download |
@@ -44,6 +46,8 @@ Color-enhanced editions of the three Game Boy adventures.
 
 ### Teenage Mutant Ninja Turtles — Heist in Time (SNES)
 
+<img src="tmnt/heist-in-time/artwork.webp" width="640" alt="Heist in Time fan artwork — the Turtles travel through time and New York City.">
+
 An expanded 13-scene beat 'em up campaign with revised encounters, boss dialogue, controller options and the Technodrome Gauntlet. Standard lives edition.
 
 | Edition | Required base CRC32 | Download |
@@ -71,6 +75,6 @@ Report bugs in the repository's [Issues](https://github.com/8BitReloaded/8BitRel
 
 This is an unofficial, non-commercial fan-project collection, not affiliated with the companies that own the original games. Their respective owners retain all rights to the original games and trademarks.
 
-This repository distributes patch files, documentation and preview screenshots only. No complete game ROMs, save files or commercial audio tracks are distributed.
+This repository distributes patch files, documentation, fan cover artwork and preview screenshots only. No complete game ROMs, save files or commercial audio tracks are distributed.
 
 Thank you for playing — **8BitReloaded**.

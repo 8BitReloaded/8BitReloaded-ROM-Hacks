@@ -1,5 +1,7 @@
 # TMNT: Heist in Time — Standard
 
+<img src="artwork.webp" width="640" alt="Heist in Time fan artwork — the Turtles travel through time and New York City.">
+
 The 8BitReloaded expanded SNES campaign features 13 scenes, updated boss encounters and dialogue, a friendly Metalhead ally in the Technodrome Gauntlet, and configurable controls.
 
 ## Download
