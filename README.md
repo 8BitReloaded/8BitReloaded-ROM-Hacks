@@ -30,6 +30,10 @@ Red and Blue Redux built on the Crystal engine. December 18, 2026 standard build
 
 Color-enhanced editions of the three Game Boy adventures.
 
+| Fall of the Foot Clan | Back from the Sewers | Radical Rescue |
+| --- | --- | --- |
+| ![Fall of the Foot Clan](tmnt/game-boy-color/fall-of-the-foot-clan.png) | ![Back from the Sewers](tmnt/game-boy-color/back-from-the-sewers.png) | ![Radical Rescue](tmnt/game-boy-color/radical-rescue.png) |
+
 | Game | Required base CRC32 | Download |
 | --- | --- | --- |
 | Fall of the Foot Clan Redux v2 | 5A6984C3 | [BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/tmnt/game-boy-color/FootClan-Redux-v2.bps) |
