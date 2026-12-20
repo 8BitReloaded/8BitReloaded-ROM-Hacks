@@ -1,0 +1,15 @@
+# Keep cartridge dumps, save files, and audio out of the public patch hub.
+*.gb
+*.gbc
+*.gba
+*.nes
+*.sfc
+*.smc
+*.rom
+*.bin
+*.sav
+*.srm
+*.state
+*.pcm
+*.msu
+*.zip

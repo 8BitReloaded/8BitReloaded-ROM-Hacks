@@ -1,0 +1,51 @@
+POKEMON RED & BLUE GBC REDUX - FINAL CLEAN-INVENTORY RELEASE
+
+These BPS patches require your own clean USA/Europe Rev-0 base ROM.
+No ROM, save file, Debug build or Gamebank edition is included.
+
+RED PATCH: Pokemon_Red_GBC_Redux.bps
+Base: Pokemon Red Version (USA, Europe), revision 0
+Base size: 1,048,576 bytes
+Base SHA-256:
+5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b
+Base SHA-1: ea9bcae617fdf159b045185467ae58b2e4a48b9a
+Patched ROM size: 1,048,576 bytes
+Patched ROM SHA-256:
+768a2597cce6e44551235be58dd9b123733f69a84b5a89a066e552fdd234b305
+
+BLUE PATCH: Pokemon_Blue_GBC_Redux.bps
+Base: Pokemon Blue Version (USA, Europe), revision 0
+Base size: 1,048,576 bytes
+Base SHA-256:
+2a951313c2640e8c2cb21f25d1db019ae6245d9c7121f754fa61afd7bee6452d
+Base SHA-1: d7037c83e1ae5b39bde3c30787637ba1d4c48ce2
+Patched ROM size: 1,048,576 bytes
+Patched ROM SHA-256:
+4458ab9cdf8a3b52f8b01a4165403bcd9661127b5aeccef48a93fa17bee3eae2
+
+1. Back up your ROM and battery save (.sav).
+2. Verify the clean base's SHA-256 against the matching value above.
+3. Use Floating IPS (the release was verified with v198), choose Apply Patch,
+   select the matching BPS and clean base, and save to a new .gbc filename.
+4. Verify the resulting ROM's SHA-256 before playing.
+5. Use a Game Boy Color emulator with battery-save support. Keep its save file
+   associated with the new ROM filename using your emulator's normal procedure.
+
+Do not apply to an older Redux ROM, a translated/modified ROM, the other color,
+or another revision. Do not disable checksum validation after an input error.
+Start again from the exact clean base for every patch application.
+
+A fresh New Game has an empty Bag. The legitimate Potion x1 in the player's
+PC remains available. Development Master Ball x99 and Rare Candy x99 stacks
+are no longer granted. Normal acquisition and use of both items are unchanged.
+
+Existing Redux battery saves remain compatible and retain their inventory,
+including items already obtained. A fresh New Game is recommended for the
+intended starting experience. Use battery saves rather than emulator save-states
+from an older build; those states are not qualified for cross-build use.
+
+These are ordinary Red and Blue editions. They are not batteryless-flash
+Gamebank cartridge patches. Physical cartridge and every-emulator compatibility
+are not claimed. No Gamebank release is included in this package.
+
+SHA256SUMS.txt lists the hashes of both patches and both public documents.

@@ -1,2 +1,72 @@
-# 8BitReloaded-ROM-Hacks
-Romhacks for some of my favorite oldschool games!
+# 8BitReloaded — ROM Hacks
+
+Welcome to the official 8BitReloaded patch download hub. We make free fan-made retro gaming projects. Download the BPS patch for your game and apply it to your own matching, clean original ROM.
+
+## Downloads
+
+### Pokémon — Gen 1 Redux (GB/GBC)
+
+The original Red and Blue engine, with Game Boy Color enhancements. Final clean-inventory release, October 12, 2026.
+
+| Edition | Required base | Download |
+| --- | --- | --- |
+| Pokémon Red GBC Redux | Red (USA/Europe), Rev 0 | [Red BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/pokemon/gen-1/Pokemon_Red_GBC_Redux.bps) |
+| Pokémon Blue GBC Redux | Blue (USA/Europe), Rev 0 | [Blue BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/pokemon/gen-1/Pokemon_Blue_GBC_Redux.bps) |
+
+[Patching guide](pokemon/gen-1/PATCHING_GUIDE.txt) · [Release notes](pokemon/gen-1/RELEASE_NOTES.md) · [SHA-256](pokemon/gen-1/SHA256SUMS.txt)
+
+### Pokémon — Gen 1 Redux on Gen 2 (GBC, beta)
+
+Red and Blue Redux built on the Crystal engine. December 18, 2026 standard builds, with the evolution Pokédex registration fix. Choose the edition you want and your exact Crystal revision; both revisions produce the same patched game.
+
+| Edition | Crystal v1.0 (EE6F5188) | Crystal v1.1 (3358E30A) |
+| --- | --- | --- |
+| Red Redux | [Red v1.0 BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/pokemon/gen-2/Red_Redux_Gen2_Crystal_v1.0_EE6F5188.bps) | [Red v1.1 BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/pokemon/gen-2/Red_Redux_Gen2_Crystal_v1.1_3358E30A.bps) |
+| Blue Redux | [Blue v1.0 BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/pokemon/gen-2/Blue_Redux_Gen2_Crystal_v1.0_EE6F5188.bps) | [Blue v1.1 BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/pokemon/gen-2/Blue_Redux_Gen2_Crystal_v1.1_3358E30A.bps) |
+
+[Patching instructions](pokemon/gen-2/README.txt) · [SHA-256](pokemon/gen-2/SHA256SUMS.txt) · [Build verification](pokemon/gen-2/Verification.json)
+
+### Teenage Mutant Ninja Turtles — Game Boy Color Redux
+
+Color-enhanced editions of the three Game Boy adventures.
+
+| Game | Required base CRC32 | Download |
+| --- | --- | --- |
+| Fall of the Foot Clan Redux v2 | 5A6984C3 | [BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/tmnt/game-boy-color/FootClan-Redux-v2.bps) |
+| Back from the Sewers Redux v2 | 44F51C73 | [BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/tmnt/game-boy-color/Sewers-Redux-v2.bps) |
+| Radical Rescue Redux v2 | 58832BBC | [BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/tmnt/game-boy-color/RadicalRescue-Redux-v2.bps) |
+
+[Game details, screenshots and checksum guide](tmnt/game-boy-color/README.md)
+
+### Teenage Mutant Ninja Turtles — Heist in Time (SNES)
+
+An expanded 13-scene beat 'em up campaign with revised encounters, boss dialogue, controller options and the Technodrome Gauntlet. Standard lives edition.
+
+| Edition | Required base CRC32 | Download |
+| --- | --- | --- |
+| Heist in Time — Standard | 5940BD99 (headerless US Turtles in Time) | [BPS](https://raw.githubusercontent.com/8BitReloaded/8BitReloaded-ROM-Hacks/main/tmnt/heist-in-time/Heist-PC-Gauntlet-Standard.bps) |
+
+[Installation and checksum guide](tmnt/heist-in-time/README.md)
+
+## How to apply a patch
+
+1. Obtain a matching original game dump from your own cartridge. Back up the dump and any save files.
+2. Download the appropriate BPS patch above.
+3. Open a BPS-compatible patcher such as Floating IPS.
+4. Select **Apply Patch**, choose the downloaded BPS, and select the clean base ROM.
+5. Save the patched game under a new name. Use the appropriate emulator or compatible hardware.
+6. Verify checksums using the linked guides. If the patcher reports a mismatch, stop and check the base revision; do not bypass checksum validation.
+
+For Game Boy Color games, use a GBC-capable emulator or supported hardware. For Heist in Time, use an SNES-compatible emulator. Hardware and emulator compatibility may vary.
+
+## Feedback
+
+Report bugs in the repository's [Issues](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/issues) with the patch filename, game version, emulator or hardware, and steps to reproduce. Do not attach copyrighted ROMs.
+
+## About
+
+This is an unofficial, non-commercial fan-project collection, not affiliated with the companies that own the original games. Their respective owners retain all rights to the original games and trademarks.
+
+This repository distributes patch files, documentation and preview screenshots only. No complete game ROMs, save files or commercial audio tracks are distributed.
+
+Thank you for playing — **8BitReloaded**.

@@ -1,0 +1,6 @@
+# SHA-256 of the four other distributed files.
+# This file's own digest and the ZIP digest are recorded externally.
+991e5810d8c27a542fc0828050bc3051980b1c6e98f5b1f5765f33c898fa7462  Pokemon_Red_GBC_Redux.bps
+00a446231fbb47a511fbe5b7a4ded98070a515c8cf1ab0e0a22d6e59a6a8f196  Pokemon_Blue_GBC_Redux.bps
+d61913104fc956696ea25e1902c1318ff2431476b753538ac70947ac7ee613fc  PATCHING_GUIDE.txt
+ee9d0b3741ece41844948d6c2920581863b011bb4a176276e5003d3a259d95a4  RELEASE_NOTES.md

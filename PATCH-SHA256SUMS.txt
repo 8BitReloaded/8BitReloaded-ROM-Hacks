@@ -1,0 +1,10 @@
+00a446231fbb47a511fbe5b7a4ded98070a515c8cf1ab0e0a22d6e59a6a8f196  ./pokemon/gen-1/Pokemon_Blue_GBC_Redux.bps
+991e5810d8c27a542fc0828050bc3051980b1c6e98f5b1f5765f33c898fa7462  ./pokemon/gen-1/Pokemon_Red_GBC_Redux.bps
+c513c62f59b0d2ddcf0b11b6cc00941f153584ab0be934fb7055a4e281630600  ./pokemon/gen-2/Blue_Redux_Gen2_Crystal_v1.0_EE6F5188.bps
+fe758757d20f559f6586c1ceee59b5b6a42f2c49aa894a9857274249e2f4c63b  ./pokemon/gen-2/Blue_Redux_Gen2_Crystal_v1.1_3358E30A.bps
+eba2ac39a752f819f565e774fb4fdca62c784047085c4c4afab8adc3bed4ef2a  ./pokemon/gen-2/Red_Redux_Gen2_Crystal_v1.0_EE6F5188.bps
+703dba0c643891a81fb90caf852447908058df1116b2d80f7d43c4d790eca592  ./pokemon/gen-2/Red_Redux_Gen2_Crystal_v1.1_3358E30A.bps
+873cd2089890afefa918c9f695d3598bdcaad4929a80b8002144083ead675b0d  ./tmnt/game-boy-color/FootClan-Redux-v2.bps
+88051d87cc87dded1117d6200687591a5831abf5768f0948935bac6d40a94ad5  ./tmnt/game-boy-color/RadicalRescue-Redux-v2.bps
+19b018a5a998066a67e5464372ac1216d38c3b4af9886923e75b51e51b33220f  ./tmnt/game-boy-color/Sewers-Redux-v2.bps
+739ff3be94409e1ea8f6d6795e98a69130d80a95063066e2577effaf9a7effbc  ./tmnt/heist-in-time/Heist-PC-Gauntlet-Standard.bps

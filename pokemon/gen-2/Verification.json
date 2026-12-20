@@ -1,0 +1,92 @@
+{
+  "edition_build": "Standard Gen 2, 2026-12-18 DexQA",
+  "tool": "Floating IPS v198",
+  "sources": {
+    "1.0": {
+      "bytes": 2097152,
+      "crc32": "EE6F5188",
+      "sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+      "sha1": "f4cd194bdee0d04ca4eac29e09b8e4e9d818c133"
+    },
+    "1.1": {
+      "bytes": 2097152,
+      "crc32": "3358E30A",
+      "sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+      "sha1": "f2f52230b536214ef7c9924f483392993e226cfb"
+    }
+  },
+  "targets": {
+    "Red": {
+      "bytes": 2097152,
+      "crc32": "C9AD42E9",
+      "sha256": "f4dd10ae5279f529699154c791c3156e5293af724fdb40134b899e42a1cdd1b7"
+    },
+    "Blue": {
+      "bytes": 2097152,
+      "crc32": "534E841F",
+      "sha256": "6d228fd993a1450cb51897e20b704f09ae2eccb5d02128bcf6a87ed58c8a0704"
+    }
+  },
+  "checks": [
+    {
+      "file": "Red_Redux_Gen2_Crystal_v1.0_EE6F5188.bps",
+      "edition": "Red",
+      "source_version": "1.0",
+      "patch": {
+        "bytes": 550219,
+        "crc32": "2144DF1C",
+        "sha256": "eba2ac39a752f819f565e774fb4fdca62c784047085c4c4afab8adc3bed4ef2a"
+      },
+      "flips_byte_match": true,
+      "independent_decoder_byte_match": true,
+      "rejected_version": "1.1",
+      "flips_rejection_exit_code": 1,
+      "independent_decoder_rejection": "source checksum"
+    },
+    {
+      "file": "Red_Redux_Gen2_Crystal_v1.1_3358E30A.bps",
+      "edition": "Red",
+      "source_version": "1.1",
+      "patch": {
+        "bytes": 550319,
+        "crc32": "2144DF1C",
+        "sha256": "703dba0c643891a81fb90caf852447908058df1116b2d80f7d43c4d790eca592"
+      },
+      "flips_byte_match": true,
+      "independent_decoder_byte_match": true,
+      "rejected_version": "1.0",
+      "flips_rejection_exit_code": 1,
+      "independent_decoder_rejection": "source checksum"
+    },
+    {
+      "file": "Blue_Redux_Gen2_Crystal_v1.0_EE6F5188.bps",
+      "edition": "Blue",
+      "source_version": "1.0",
+      "patch": {
+        "bytes": 550210,
+        "crc32": "2144DF1C",
+        "sha256": "c513c62f59b0d2ddcf0b11b6cc00941f153584ab0be934fb7055a4e281630600"
+      },
+      "flips_byte_match": true,
+      "independent_decoder_byte_match": true,
+      "rejected_version": "1.1",
+      "flips_rejection_exit_code": 1,
+      "independent_decoder_rejection": "source checksum"
+    },
+    {
+      "file": "Blue_Redux_Gen2_Crystal_v1.1_3358E30A.bps",
+      "edition": "Blue",
+      "source_version": "1.1",
+      "patch": {
+        "bytes": 550310,
+        "crc32": "2144DF1C",
+        "sha256": "fe758757d20f559f6586c1ceee59b5b6a42f2c49aa894a9857274249e2f4c63b"
+      },
+      "flips_byte_match": true,
+      "independent_decoder_byte_match": true,
+      "rejected_version": "1.0",
+      "flips_rejection_exit_code": 1,
+      "independent_decoder_rejection": "source checksum"
+    }
+  ]
+}
