@@ -6,7 +6,9 @@ Welcome to the official 8BitReloaded patch download hub. We make free fan-made r
 
 ### Pokémon — Gen 1 Redux (GB/GBC)
 
-<img src="pokemon/gen-1/cover.webp" width="450" alt="Pokémon Redux fan cover — Same roots. A brighter journey.">
+<img src="pokemon/gen-1/cover.webp" width="450" alt="Pokémon Redux original Gen 1 fan box art">
+
+*Unofficial fan box art; the retro rating graphic is decorative. These projects have not been rated by the ESRB.*
 
 The original Red and Blue engine, with Game Boy Color enhancements. Final clean-inventory release, October 12, 2026.
 
@@ -18,6 +20,10 @@ The original Red and Blue engine, with Game Boy Color enhancements. Final clean-
 [Patching guide](pokemon/gen-1/PATCHING_GUIDE.txt) · [Release notes](pokemon/gen-1/RELEASE_NOTES.md) · [SHA-256](pokemon/gen-1/SHA256SUMS.txt)
 
 ### Pokémon — Gen 1 Redux on Gen 2 (GBC, beta)
+
+<img src="pokemon/gen-2/cover.webp" width="450" alt="Pokémon Redux Generation 2 fan box art">
+
+*Unofficial fan box art; the retro rating graphic is decorative. These projects have not been rated by the ESRB.*
 
 Red and Blue Redux built on the Crystal engine. December 18, 2026 standard builds, with the evolution Pokédex registration fix. Choose the edition you want and your exact Crystal revision; both revisions produce the same patched game.
 
