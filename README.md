@@ -1,6 +1,8 @@
 # 8BitReloaded — ROM Hacks
 
-Welcome to the official 8BitReloaded patch download hub. We make free fan-made retro gaming projects. Download the BPS patch for your game and apply it to your own matching, clean original ROM. Gen 2 Redux is in Beta stage and has known graphical issues. Updates coming by Xmas Eve, maybe sooner. Heist in Time will get it's 8 playable characters plus sprite selection on the same day. 
+Welcome to the official 8BitReloaded patch download hub. We make free fan-made retro gaming projects. Download the BPS patch for your game and apply it to your own matching, clean original ROM. 
+
+Gen 2 Redux is in Beta stage and has known graphical issues. Updates coming by Xmas Eve, maybe sooner. Heist in Time will get it's 8 playable characters plus sprite selection on the same day. 
 
 ## Downloads
 
