@@ -23,6 +23,8 @@ The original Red and Blue engine, with Game Boy Color enhancements. Final clean-
 
 ### Pokémon — Gen 1 Redux on Gen 2 (GBC, beta)
 
+Known Bugs. Patches coming soon!
+
 <img src="pokemon/gen-2/cover.webp" width="450" alt="Pokémon Redux Generation 2 fan box art">
 
 *Unofficial fan box art; the retro rating graphic is decorative. These projects have not been rated by the ESRB.*
