@@ -2,7 +2,7 @@
 
 Welcome to the official 8BitReloaded patch download hub. We make free fan-made retro gaming projects. Download the BPS patch for your game and apply it to your own matching, clean original ROM. 
 
-Gen 2 Redux is in Beta stage and has known graphical issues. Updates coming by Xmas Eve, maybe sooner. Heist in Time update is HERE! 8 playable characters and you can now choose between Sega and SNES sprites! 
+Gen 2 Redux just recieved it's first major patch. Fixing multiple issues. Old versions were removed. Heist in Time now has the 8 playable characters and Music Zip file available.
 
 ## Downloads
 
