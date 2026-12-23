@@ -2,11 +2,11 @@
 
 Welcome to the official 8BitReloaded patch download hub. We make free fan-made retro gaming projects. Download the BPS patch for your game and apply it to your own matching, clean original ROM. 
 
-Gen 2 Redux just recieved it's first major patch. Fixing multiple issues. Old versions were removed. Heist in Time now has the 8 playable characters and Music Zip file available.
+Gen 2 Redux has received updated bug-fix patches. Heist in Time now offers an expanded eight-character PC edition and a six-character standalone edition.
 
 ## Downloads
 
-Download directly from the tables below, or browse [all GitHub releases](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases). Each listed download is a release asset with its own download counter.
+Download from the tables or linked release pages below, or browse [all GitHub releases](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases). Release assets have their own download counters.
 
 ### Pokémon — Gen 1 Redux (GB/GBC)
 
@@ -25,20 +25,20 @@ The original Red and Blue engine, with Game Boy Color enhancements. Final clean-
 
 ### Pokémon — Gen 1 Redux on Gen 2 (GBC, beta)
 
-Known Bugs. Patches coming soon!
+Beta in active development; see the release notes for current fixes and known issues.
 
 <img src="pokemon/gen-2/cover.webp" width="450" alt="Pokémon Redux Generation 2 fan box art">
 
 *Unofficial fan box art; the retro rating graphic is decorative. These projects have not been rated by the ESRB.*
 
-Red and Blue Redux built on the Crystal engine. December 18, 2026 standard builds, with the evolution Pokédex registration fix. Choose the edition you want and your exact Crystal revision; both revisions produce the same patched game.
+Red and Blue Redux built on the Crystal engine. Choose your edition and exact Crystal revision. The release page contains the current patches and update notes.
 
 | Edition | Crystal v1.0 (EE6F5188) | Crystal v1.1 (3358E30A) |
 | --- | --- | --- |
-| Red Redux | [Red v1.0 BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/pokemon-gen2-redux-beta/Red_Redux_Gen2_Crystal_v1.0_EE6F5188.bps) | [Red v1.1 BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/pokemon-gen2-redux-beta/Red_Redux_Gen2_Crystal_v1.1_3358E30A.bps) |
-| Blue Redux | [Blue v1.0 BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/pokemon-gen2-redux-beta/Blue_Redux_Gen2_Crystal_v1.0_EE6F5188.bps) | [Blue v1.1 BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/pokemon-gen2-redux-beta/Blue_Redux_Gen2_Crystal_v1.1_3358E30A.bps) |
+| Red Redux | [Red patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) | [Red patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) |
+| Blue Redux | [Blue patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) | [Blue patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) |
 
-[Gen 2 beta release page](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) · [Patching instructions](pokemon/gen-2/README.txt) · [SHA-256](pokemon/gen-2/SHA256SUMS.txt) · [Build verification](pokemon/gen-2/Verification.json)
+[Gen 2 beta release page — current downloads and instructions](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta)
 
 ### Teenage Mutant Ninja Turtles — Game Boy Color Redux
 
@@ -60,14 +60,16 @@ Color-enhanced editions of the three Game Boy adventures.
 
 <img src="tmnt/heist-in-time/artwork.webp" width="640" alt="Heist in Time fan artwork — the Turtles travel through time and New York City.">
 
-An expanded 13-scene beat 'em up campaign with revised encounters, boss dialogue, controller options and the Technodrome Gauntlet. Standard lives edition.
+An expanded 13-scene beat 'em up campaign with revised encounters, boss dialogue, controller options and the Technodrome Gauntlet. Choose the six-character standalone edition or the enhanced eight-character PC package with MSU-1 graphics and music.
 
 | Edition | Required base CRC32 | Download |
 | --- | --- | --- |
-| Heist in Time — Standard | 5940BD99 (headerless US Turtles in Time) | [BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/heist-in-time-beta1-pc/Heist-PC-Gauntlet-Standard.bps) |
-| Heist in Time — Enhanced PC (MSU-1, standard lives) | 5940BD99 (same base) | [ZIP — patch + music (129 MiB)](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/heist-in-time-beta1-pc/Heist-in-Time-PC-Standard-Patch-and-Music.zip) |
+| Heist in Time — Standalone (6 fighters) | 5940BD99 (headerless US Turtles in Time) | [Current BPS — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc) |
+| Heist in Time — Enhanced PC (8 fighters, MSU-1) | 5940BD99 (same base) | [Current ZIP — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc) |
 
-[Installation and checksum guide](tmnt/heist-in-time/README.md) · [Heist in Time release page](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc)
+[Heist in Time release page — current downloads and installation instructions](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc)
+
+Use the updated Enhanced ZIP for the full eight-character experience; do not mix its MSU-1 data with older packages.
 
 ## How to apply a patch
 
