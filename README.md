@@ -43,13 +43,23 @@ Available in Red and Blue for English Crystal v1.0 (CRC32 EE6F5188) and v1.1 (CR
 
 **Status: Released · Game Boy Color enhancements**
 
-Revisit all three classic handheld adventures with enhanced color presentation.
+Revisit all three classic handheld adventures with enhanced color presentation. The Christmas v3 update refines character palettes and artwork; both v2 and v3 remain available for comparison. See the release page for the new comparison screenshot.
 
 | Fall of the Foot Clan | Back from the Sewers | Radical Rescue |
 | --- | --- | --- |
 | ![Fall of the Foot Clan](tmnt/game-boy-color/fall-of-the-foot-clan.png) | ![Back from the Sewers](tmnt/game-boy-color/back-from-the-sewers.png) | ![Radical Rescue](tmnt/game-boy-color/radical-rescue.png) |
 
 **[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-gbc-redux-v2)**
+
+### Teenage Mutant Ninja Turtles II — The Arcade Game (SNES Redux)
+
+**Status: Beta R9 · Christmas release — December 25, 2026**
+
+The NES arcade adventure rebuilt for SNES. Choose the Original Palette or enhanced SNES Color edition, with Classic and Enhanced combat modes, single-player and two-player local co-op, and MSU-1 music.
+
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-ii-snes-redux-beta-r9)** · [Project information](tmnt/tmnt-ii-snes-redux/README.md)
+
+See the release page for gameplay comparisons from City Streets, Dojo and Technodrome.
 
 ### Teenage Mutant Ninja Turtles — Heist in Time (SNES)
 
