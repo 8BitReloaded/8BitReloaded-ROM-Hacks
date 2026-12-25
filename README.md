@@ -3,6 +3,9 @@
 **Classic games. Reimagined. Free to play.**
 
 Welcome to our collection of unofficial retro gaming projects. Explore the games below, then visit their individual release pages for the current patches, installation instructions and update notes.
+I made Pokemon (Gen 1) Redux, in a little over 3 months. It took a lot of time and effort to learn VSC, rgbds, and MSYS2. After using AI to make the cover, unfortunatley I got a lot of hate for that. 
+Going forward, to save time and many headaches, I'm going to us AI tools to assist in development (They can review code, help with regression testing, etc). I would rather not defend myself after months 
+of developing games I think others would thoroughly enjoy when I could still produce great games at no cost! If you are 100% against AI assisted help, this github is not for you. Thanks for understanding!
 
 [Pokémon Collection](#pokémon-collection) · [TMNT Collection](#tmnt-collection) · [Installation](#installation) · [All Releases](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases)
 
