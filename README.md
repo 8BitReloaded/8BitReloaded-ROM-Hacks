@@ -49,6 +49,10 @@ Revisit all three classic handheld adventures with enhanced color presentation. 
 | --- | --- | --- |
 | ![Fall of the Foot Clan](tmnt/game-boy-color/fall-of-the-foot-clan.png) | ![Back from the Sewers](tmnt/game-boy-color/back-from-the-sewers.png) | ![Radical Rescue](tmnt/game-boy-color/radical-rescue.png) |
 
+**Redux v3 — before and after**
+
+![Game Boy trilogy v3 comparison](https://github.com/user-attachments/assets/ec4be99f-e216-4323-a6f7-189837e10afb)
+
 **[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-gbc-redux-v2)**
 
 ### Teenage Mutant Ninja Turtles II — The Arcade Game (SNES Redux)
@@ -57,9 +61,21 @@ Revisit all three classic handheld adventures with enhanced color presentation. 
 
 The NES arcade adventure rebuilt for SNES. Choose the Original Palette or enhanced SNES Color edition, with Classic and Enhanced combat modes, single-player and two-player local co-op, and MSU-1 music.
 
-**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-ii-snes-redux-beta-r9)** · [Project information](tmnt/tmnt-ii-snes-redux/README.md)
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-2-snes-redux)** · [Project information](tmnt/tmnt-ii-snes-redux/README.md)
 
-See the release page for gameplay comparisons from City Streets, Dojo and Technodrome.
+### Classic vs. SNES Color
+
+**Dojo**
+
+![Dojo comparison](https://github.com/user-attachments/assets/4a254eba-1457-40c5-a84f-22448abd120a)
+
+**Technodrome**
+
+![Technodrome comparison](https://github.com/user-attachments/assets/58c2703c-a437-42f4-ac9b-78c7bc617d8d)
+
+**Krang**
+
+![Krang comparison](https://github.com/user-attachments/assets/3c8eba73-e79b-481e-bcd5-46685d8f3d18)
 
 ### Teenage Mutant Ninja Turtles — Heist in Time (SNES)
 
