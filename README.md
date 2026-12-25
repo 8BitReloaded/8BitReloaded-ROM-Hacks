@@ -1,95 +1,92 @@
-# 8BitReloaded — ROM Hacks
+# 8BitReloaded — Game Library
 
-Welcome to the official 8BitReloaded patch download hub. We make free fan-made retro gaming projects. Download the BPS patch for your game and apply it to your own matching, clean original ROM. 
+**Classic games. Reimagined. Free to play.**
 
-Gen 2 Redux has received updated bug-fix patches. Heist in Time now offers an expanded eight-character PC edition and a six-character standalone edition.
+Welcome to our collection of unofficial retro gaming projects. Explore the games below, then visit their individual release pages for the current patches, installation instructions and update notes.
 
-## Downloads
+[Pokémon Collection](#pokémon-collection) · [TMNT Collection](#tmnt-collection) · [Installation](#installation) · [All Releases](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases)
 
-Download from the tables or linked release pages below, or browse [all GitHub releases](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases). Release assets have their own download counters.
+## Pokémon Collection
 
-### Pokémon — Gen 1 Redux (GB/GBC)
+### Pokémon Red & Blue — Gen 1 Redux (GB/GBC)
 
 <img src="pokemon/gen-1/cover.webp" width="450" alt="Pokémon Redux original Gen 1 fan box art">
 
-*Unofficial fan box art; the retro rating graphic is decorative. These projects have not been rated by the ESRB.*
+**Status: Final · Original Red/Blue engine**
 
-The original Red and Blue engine, with Game Boy Color enhancements. Final clean-inventory release, October 12, 2026.
+Rediscover Kanto with native Game Boy Color enhancements, expanded starter choices, adaptive Rival teams, reworked encounters, signature moves, revamped major battles, training opportunities and expanded postgame content.
 
-| Edition | Required base | Download |
-| --- | --- | --- |
-| Pokémon Red GBC Redux | Red (USA/Europe), Rev 0 | [Red BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/pokemon-gen1-redux-final/Pokemon_Red_GBC_Redux.bps) |
-| Pokémon Blue GBC Redux | Blue (USA/Europe), Rev 0 | [Blue BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/pokemon-gen1-redux-final/Pokemon_Blue_GBC_Redux.bps) |
+Available in Red and Blue. Requires the matching original USA/Europe Rev 0 game.
 
-[Gen 1 release page](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen1-redux-final) · [Patching guide](pokemon/gen-1/PATCHING_GUIDE.txt) · [Release notes](pokemon/gen-1/RELEASE_NOTES.md) · [SHA-256](pokemon/gen-1/SHA256SUMS.txt)
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen1-redux-final)** · [Release notes](pokemon/gen-1/RELEASE_NOTES.md)
 
-### Pokémon — Gen 1 Redux on Gen 2 (GBC, beta)
-
-Beta in active development; see the release notes for current fixes and known issues.
+### Pokémon Red & Blue — Gen 1 Redux on Gen 2 (GBC)
 
 <img src="pokemon/gen-2/cover.webp" width="450" alt="Pokémon Redux Generation 2 fan box art">
 
-*Unofficial fan box art; the retro rating graphic is decorative. These projects have not been rated by the ESRB.*
+**Status: Beta · Pokémon Crystal engine**
 
-Red and Blue Redux built on the Crystal engine. Choose your edition and exact Crystal revision. The release page contains the current patches and update notes.
+Experience Redux's reimagined Kanto on the Generation II engine. Updated bug-fix patches are available; consult the release notes for current fixes and known issues.
 
-| Edition | Crystal v1.0 (EE6F5188) | Crystal v1.1 (3358E30A) |
-| --- | --- | --- |
-| Red Redux | [Red patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) | [Red patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) |
-| Blue Redux | [Blue patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) | [Blue patches — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta) |
+Available in Red and Blue for English Crystal v1.0 (CRC32 EE6F5188) and v1.1 (CRC32 3358E30A).
 
-[Gen 2 beta release page — current downloads and instructions](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta)
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/pokemon-gen2-redux-beta)**
 
-### Teenage Mutant Ninja Turtles — Game Boy Color Redux
+*Pokémon cover artwork is unofficial fan art; decorative rating graphics do not represent an ESRB rating.*
 
-Color-enhanced editions of the three Game Boy adventures.
+## TMNT Collection
+
+### Teenage Mutant Ninja Turtles — Game Boy Color Redux Trilogy
+
+**Status: Released · Game Boy Color enhancements**
+
+Revisit all three classic handheld adventures with enhanced color presentation.
 
 | Fall of the Foot Clan | Back from the Sewers | Radical Rescue |
 | --- | --- | --- |
 | ![Fall of the Foot Clan](tmnt/game-boy-color/fall-of-the-foot-clan.png) | ![Back from the Sewers](tmnt/game-boy-color/back-from-the-sewers.png) | ![Radical Rescue](tmnt/game-boy-color/radical-rescue.png) |
 
-| Game | Required base CRC32 | Download |
-| --- | --- | --- |
-| Fall of the Foot Clan Redux v2 | 5A6984C3 | [BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/tmnt-gbc-redux-v2/FootClan-Redux-v2.bps) |
-| Back from the Sewers Redux v2 | 44F51C73 | [BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/tmnt-gbc-redux-v2/Sewers-Redux-v2.bps) |
-| Radical Rescue Redux v2 | 58832BBC | [BPS](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/tmnt-gbc-redux-v2/RadicalRescue-Redux-v2.bps) |
-
-[Trilogy release page](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-gbc-redux-v2) · [Game details, screenshots and checksum guide](tmnt/game-boy-color/README.md)
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-gbc-redux-v2)**
 
 ### Teenage Mutant Ninja Turtles — Heist in Time (SNES)
 
-<img src="tmnt/heist-in-time/artwork.webp" width="640" alt="Heist in Time fan artwork — the Turtles travel through time and New York City.">
+<img src="tmnt/heist-in-time/artwork.webp" width="640" alt="Heist in Time fan artwork">
 
-An expanded 13-scene beat 'em up campaign with revised encounters, boss dialogue, controller options and the Technodrome Gauntlet. Choose the six-character standalone edition or the enhanced eight-character PC package with MSU-1 graphics and music.
+**Status: Released · Expanded SNES campaign**
 
-| Edition | Required base CRC32 | Download |
-| --- | --- | --- |
-| Heist in Time — Standalone (6 fighters) | 5940BD99 (headerless US Turtles in Time) | [Current BPS — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc) |
-| Heist in Time — Enhanced PC (8 fighters, MSU-1) | 5940BD99 (same base) | [Current ZIP — release assets](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc) |
+An expanded 13-scene beat 'em up adventure inspired by Turtles in Time and The Hyperstone Heist, with redesigned encounters, boss dialogue, configurable controls and the Technodrome Gauntlet.
 
-[Heist in Time release page — current downloads and installation instructions](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc)
+| Edition | Features |
+| --- | --- |
+| Standalone | Six playable fighters |
+| Enhanced PC | Eight playable fighters, selectable Turtle graphics, MSU-1 graphics data and enhanced music |
 
-Use the updated Enhanced ZIP for the full eight-character experience; do not mix its MSU-1 data with older packages.
+Use the current Enhanced ZIP for the complete eight-character experience. Do not mix its MSU-1 data with older packages. Requires a clean headerless US Turtles in Time ROM (CRC32 5940BD99).
 
-## How to apply a patch
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/heist-in-time-beta1-pc)**
 
-1. Obtain a matching original game dump from your own cartridge. Back up the dump and any save files.
-2. Download the appropriate BPS patch above.
-3. Open a BPS-compatible patcher such as Floating IPS.
-4. Select **Apply Patch**, choose the downloaded BPS, and select the clean base ROM.
-5. Save the patched game under a new name. Use the appropriate emulator or compatible hardware.
-6. Verify checksums using the linked guides. If the patcher reports a mismatch, stop and check the base revision; do not bypass checksum validation.
+## Installation
 
-For Game Boy Color games, use a GBC-capable emulator or supported hardware. For Heist in Time, use an SNES-compatible emulator. Hardware and emulator compatibility may vary.
+1. Visit the release page for your chosen game and read the current instructions.
+2. Obtain a matching clean original game dump from your own cartridge and back up your saves.
+3. Download the appropriate release asset and apply the BPS patch using a compatible patcher such as Floating IPS.
+4. Save the patched game under a new filename. Keep checksum validation enabled.
+5. Follow any additional instructions for external graphics or audio files.
 
-## Feedback
+Use compatible emulators or hardware. Compatibility varies by release.
 
-Report bugs in the repository's [Issues](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/issues) with the patch filename, game version, emulator or hardware, and steps to reproduce. Do not attach copyrighted ROMs.
+## Stay Updated
+
+Click **Watch → Custom → Releases** at the top of this repository to subscribe to new releases.
+
+[Browse all releases](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases) · [Report a bug](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/issues)
+
+When reporting a bug, include the patch filename, game version, emulator or hardware and steps to reproduce. Do not attach copyrighted ROMs.
 
 ## About
 
-This is an unofficial, non-commercial fan-project collection, not affiliated with the companies that own the original games. Their respective owners retain all rights to the original games and trademarks.
+8BitReloaded creates free, unofficial, non-commercial fan projects. We are not affiliated with the original rights holders. All respective trademarks and intellectual property belong to their owners.
 
-This repository distributes patch files, documentation, fan cover artwork and preview screenshots, plus the optional enhanced PC music package as a release asset. No complete game ROMs or save files are distributed.
+No complete game ROMs or save files are distributed.
 
 Thank you for playing — **8BitReloaded**.
