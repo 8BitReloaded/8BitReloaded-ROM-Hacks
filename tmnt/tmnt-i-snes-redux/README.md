@@ -1,12 +1,14 @@
 # TMNT I — SNES Redux
 
-**Public Beta R6 · MSU-1 · Patch upload pending**
+**Public Beta R6 · MSU-1**
 
 Original Palette and enhanced SNES Color editions.
 
 ## Patch files
 
-Upload pending:
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-i-snes-redux-beta-r6)**
+
+Downloads become available when the beta release is published. Expected patch files:
 
 - `TMNT-I-Original-MSU1-Beta-Rev6.bps`
 - `TMNT-I-SnesColor-MSU1-Beta-Rev6.bps`
