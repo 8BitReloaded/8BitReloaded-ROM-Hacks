@@ -97,11 +97,20 @@ The NES arcade adventure rebuilt for SNES. Choose the Original Palette or enhanc
 
 ### Teenage Mutant Ninja Turtles III — The Manhattan Project (SNES Redux)
 
-**Status: Public Beta R4 · MSU-1 · Patch upload pending**
+**Status: Public Beta R4 · MSU-1**
 
-The classic NES beat 'em up brought to SNES, available in Original Palette and enhanced SNES Color editions.
+Return to the classic NES beat 'em up on SNES. Fight through the beach, the broken bridge and the showdown with Super Shredder in Original Palette or enhanced SNES Color editions, with MSU-1 music and recent performance and graphical improvements.
 
-[Project information](tmnt/tmnt-iii-snes-redux/README.md)
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-iii-snes-redux-beta-r4)** · [Project information](tmnt/tmnt-iii-snes-redux/README.md)
+
+[Original Palette ZIP](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/tmnt-iii-snes-redux-beta-r4/TMNT-III-Original-MSU1-Beta-Rev4.zip) · [SNES Color ZIP](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/tmnt-iii-snes-redux-beta-r4/TMNT-III-SnesColor-MSU1-Beta-Rev4.zip)
+
+**SNES Color — Gameplay screenshots**
+
+| Beach | Broken Bridge | Super Shredder |
+| --- | --- | --- |
+| ![Beach](https://github.com/user-attachments/assets/24af2a00-fb06-4110-8160-37598ebe39f7) | ![Broken Bridge](https://github.com/user-attachments/assets/dcaa1622-ed8c-4dc0-8fa3-3ca11eb019a8) | ![Super Shredder](https://github.com/user-attachments/assets/02c1d621-8b35-4775-abbe-fbf0b2eaf6b3) |
+
 
 ### Teenage Mutant Ninja Turtles — Heist in Time (SNES)
 
