@@ -55,6 +55,14 @@ Revisit all three classic handheld adventures with enhanced color presentation. 
 
 **[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-gbc-redux-v2)**
 
+### Teenage Mutant Ninja Turtles — SNES Redux
+
+**Status: Public Beta R6 · MSU-1 · Patch upload pending**
+
+The original NES adventure brought to SNES, available in Original Palette and enhanced SNES Color editions.
+
+[Project information](tmnt/tmnt-i-snes-redux/README.md)
+
 ### Teenage Mutant Ninja Turtles II — The Arcade Game (SNES Redux)
 
 **Status: Beta R9 · Christmas release — December 25, 2026**
@@ -76,6 +84,14 @@ The NES arcade adventure rebuilt for SNES. Choose the Original Palette or enhanc
 **Krang**
 
 ![Krang comparison](https://github.com/user-attachments/assets/3c8eba73-e79b-481e-bcd5-46685d8f3d18)
+
+### Teenage Mutant Ninja Turtles III — The Manhattan Project (SNES Redux)
+
+**Status: Public Beta R4 · MSU-1 · Patch upload pending**
+
+The classic NES beat 'em up brought to SNES, available in Original Palette and enhanced SNES Color editions.
+
+[Project information](tmnt/tmnt-iii-snes-redux/README.md)
 
 ### Teenage Mutant Ninja Turtles — Heist in Time (SNES)
 
