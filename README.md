@@ -57,11 +57,13 @@ Revisit all three classic handheld adventures with enhanced color presentation. 
 
 ### Teenage Mutant Ninja Turtles — SNES Redux
 
-**Status: Public Beta R6 · MSU-1 · Patch upload pending**
+**Status: Public Beta R6 · MSU-1**
 
 The original NES adventure brought to SNES, available in Original Palette and enhanced SNES Color editions.
 
-[Project information](tmnt/tmnt-i-snes-redux/README.md)
+**[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-i-snes-redux-beta-r6)** · [Project information](tmnt/tmnt-i-snes-redux/README.md)
+
+*Downloads become available when the beta release is published.*
 
 ### Teenage Mutant Ninja Turtles II — The Arcade Game (SNES Redux)
 
