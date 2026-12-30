@@ -63,7 +63,7 @@ The original NES adventure brought to SNES, available in Original Palette and en
 
 **[View Release & Downloads](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/tag/tmnt-i-snes-redux-beta-r6)** · [Project information](tmnt/tmnt-i-snes-redux/README.md)
 
-*Downloads become available when the beta release is published.*
+[Original Palette ZIP](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/tmnt-i-snes-redux-beta-r6/TMNT-I-Original-MSU1-Beta-Rev6.zip) · [SNES Color ZIP](https://github.com/8BitReloaded/8BitReloaded-ROM-Hacks/releases/download/tmnt-i-snes-redux-beta-r6/TMNT-I-SnesColor-MSU1-Beta-Rev6.zip)
 
 ### Teenage Mutant Ninja Turtles II — The Arcade Game (SNES Redux)
 
